@@ -86,4 +86,6 @@ Load `HP14SSMC.kext` after `Lilu.kext` and `VirtualSMC.kext` in OpenCore (`Kerne
 
 ## Credits
 
-- [Acidanthera](https://github.com/acidanthera) (`Lilu`, `VirtualSMC`, `MacKernelSDK`)
+- [Acidanthera](https://github.com/acidanthera) (Lilu, VirtualSMC, MacKernelSDK)
+
+Detailed verification logs and design notes: [docs/hp14s-notes.md](docs/hp14s-notes.md).
